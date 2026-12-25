@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aurelis.center/sitemap.xml

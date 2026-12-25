@@ -1,0 +1,7 @@
+# Aurelis
+> Cultural concierge on Ink. Ask a city, leave with culture.
+Live: https://aurelis.center
+Ask builds one sourced day from real OpenStreetMap venue records: museums, galleries, theatres, arts centres, concert halls. Every stop links its source record and venue site when available.
+Pages: /cities /scouts /passport /tokenomics /whitepaper /docs /about
+Status: product live, passport on device, scout drafts live, token not launched. Token access planned on Hookit on Ink after product proof. No official contract address yet.
+Data: venue records © OpenStreetMap contributors, ODbL. Confirm programme and tickets with each venue.
